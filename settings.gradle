@@ -1,0 +1,4 @@
+rootProject.name = 'VUA-AADBDT'
+include 'DAL'
+include 'BLL'
+include 'Application'
